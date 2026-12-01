@@ -1,16 +1,16 @@
 {
   "plan": "free",
   "has_subscription": false,
-  "weekly_used_pct": 76,
-  "weekly_remaining_pct": 24,
+  "weekly_used_pct": 100,
+  "weekly_remaining_pct": 0,
   "reset_text": "Dec 2 at 7:02 PM CST",
   "reset_iso": "2026-12-02T19:02:00+08:00",
-  "additional_used_pct": 4,
-  "additional_remaining_pct": 96,
+  "additional_used_pct": 6,
+  "additional_remaining_pct": 94,
   "additional_left": "27B tokens left",
-  "raw": "The user does not have a subscription.\nUsage: 76% of free weekly limit.\nWeekly limit resets Dec 2 at 7:02 PM CST\nAdditional tokens: 4% used (27B tokens left)",
-  "updated_at": "2026-11-26T15:10:20Z",
-  "updated_at_cst": "2026-11-26 23:10 CST",
+  "raw": "The user does not have a subscription.\nUsage: 100% of free weekly limit.\nWeekly limit resets Dec 2 at 7:02 PM CST\nAdditional tokens: 6% used (27B tokens left)",
+  "updated_at": "2026-12-01T22:47:33Z",
+  "updated_at_cst": "2026-12-02 06:47 CST",
   "source": "repo",
   "raw_url": "https://raw.githubusercontent.com/shuting52/10-05landezhaole/main/muse-usage.json"
 }
