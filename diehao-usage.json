@@ -1,0 +1,66 @@
+{
+  "accounts": [
+    {
+      "emailSha256": "cb9a230367bbf2b4a8cc16e356718c60b96aac89d84f1947c31a2c21ad2da1eb",
+      "emailMasked": "chenshuting0922@gm…",
+      "usedPct": 0,
+      "resetText": "12月4日重置",
+      "resetIso": "",
+      "additionalUsedPct": 0,
+      "additionalLeft": "余 20 亿",
+      "inviteCode": "TEST01",
+      "inviteRemaining": 28,
+      "avatarUrl": null
+    },
+    {
+      "emailSha256": "d610b7c77b094e76a2ab0f9d12eb5cc939ea9faaf3dd90ec9a0d6e7919356800",
+      "emailMasked": "chenshuting0913@gm…",
+      "usedPct": 0,
+      "resetText": "12月7日重置",
+      "resetIso": "",
+      "additionalUsedPct": 3,
+      "additionalLeft": "余 38 亿",
+      "inviteCode": "TEST02",
+      "inviteRemaining": 15,
+      "avatarUrl": null
+    },
+    {
+      "emailSha256": "db87c33b8835bab01771bdc97b78b446eafadf1c65355088395640fc42cd59f6",
+      "emailMasked": "shutingchen512@gma…",
+      "usedPct": 35,
+      "resetText": "12月5日重置",
+      "resetIso": "",
+      "additionalUsedPct": 0,
+      "additionalLeft": "余 310 亿",
+      "inviteCode": null,
+      "inviteRemaining": 0,
+      "avatarUrl": null
+    },
+    {
+      "emailSha256": "7e0f5d63ceb0ae3d15c196696bc1a772721eebf8360a3d4ea93e285f1fc0acd0",
+      "emailMasked": "chenshuting0923@gm…",
+      "usedPct": 45,
+      "resetText": "12月2日重置",
+      "resetIso": "2026-12-02T19:02:00+08:00",
+      "additionalUsedPct": 0,
+      "additionalLeft": "余 300 亿",
+      "inviteCode": null,
+      "inviteRemaining": null,
+      "avatarUrl": null
+    },
+    {
+      "emailSha256": "4687f2fc6135a91581fa28eb77e8298848981f2e3995b20e2c0bdcbf7382dbd8",
+      "emailMasked": "chenshuting0…",
+      "usedPct": 100,
+      "resetText": "12月2日重置",
+      "resetIso": "2026-12-02T19:02:00+08:00",
+      "additionalUsedPct": 6,
+      "additionalLeft": "余 274 亿",
+      "inviteCode": null,
+      "inviteRemaining": null,
+      "avatarUrl": null
+    }
+  ],
+  "updated_at": "2026-12-02T08:30:00+08:00",
+  "source": "test"
+}
